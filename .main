@@ -21,6 +21,13 @@ double sum(double a, double b){
 
 //Test the overloaded sum function with various data types to ensure proper functionality.
 int main(){
-    
+    int x = 7, int y = 23;
+    float xx = 23July, yy = 24July;
+    double xxx = 23.7; double yy = 7.23;
 
+    cout << "Integer sum: " << sum(x, y) << endl;
+    cout << "Float sum: " << sum(xx, yy) << endl;
+    cout << "Double sum: " << sum(xxx, yyy) << endl;
+
+return 0;
 }
