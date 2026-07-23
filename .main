@@ -1,9 +1,26 @@
 #include <iostream>
 using namespace std;
 
+//Define a function called 'sum' that calculates the sum of two integers.
+//Overload the sum function to handle different arguments, such as integers, floats, and doubles.
+//Create integers
+int sum(int a, int b){
+    return a + b;
+}
+
+//Create floats
+float sum(float a, float b){
+    return a + b;
+}
+
+//Create doubles
+double sum(double a, double b){
+    return a + b;
+}
 
 
-
+//Test the overloaded sum function with various data types to ensure proper functionality.
 int main(){
+    
 
 }
